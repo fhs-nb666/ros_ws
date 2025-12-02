@@ -1,0 +1,6 @@
+[ 13%] Built target gtest
+[ 26%] Built target gtest_main
+[ 40%] Built target armor_detector_node
+[ 73%] Built target armor_detector
+[ 80%] [32m[1mLinking CXX executable test_number_cls[0m
+[ 86%] [32m[1mLinking CXX executable test_node_startup[0m

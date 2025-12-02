@@ -1,0 +1,4 @@
+Log file created at: 2025/11/16 18:22:14
+Running on machine: fhs-R15
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W1116 18:22:14.594138 22792 MVCameraBase.cpp:98] Device:(name:RM_Sentinel_Left sn:044180120185)Lost
