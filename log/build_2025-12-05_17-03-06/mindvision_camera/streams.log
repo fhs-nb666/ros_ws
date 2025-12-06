@@ -1,0 +1,37 @@
+[0.015s] Invoking command in '/home/fhs/ros_ws/build/mindvision_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/fhs/ros_ws/build/mindvision_camera -- -j20 -l20
+[0.077s] [ 50%] Built target mindvision_camera_node
+[0.088s] [ 75%] [32mBuilding CXX object CMakeFiles/mindvision_camera.dir/src/mv_camera_node.cpp.o[0m
+[3.063s] [100%] [32m[1mLinking CXX shared library libmindvision_camera.so[0m
+[3.222s] [100%] Built target mindvision_camera
+[3.237s] Invoked command in '/home/fhs/ros_ws/build/mindvision_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/fhs/ros_ws/build/mindvision_camera -- -j20 -l20
+[3.240s] Invoking command in '/home/fhs/ros_ws/build/mindvision_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/fhs/ros_ws/build/mindvision_camera
+[3.249s] -- Install configuration: ""
+[3.249s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/lib/mindvision_camera/mindvision_camera_node
+[3.249s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/environment/library_path.sh
+[3.250s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/environment/library_path.dsv
+[3.250s] -- Installing: /home/fhs/ros_ws/install/mindvision_camera/lib/libmindvision_camera.so
+[3.251s] -- Set runtime path of "/home/fhs/ros_ws/install/mindvision_camera/lib/libmindvision_camera.so" to ""
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/config
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/config/camera_info.yaml
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/config/camera_params.yaml
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/launch
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/launch/mv_launch.py
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/ament_index/resource_index/package_run_dependencies/mindvision_camera
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/ament_index/resource_index/parent_prefix_path/mindvision_camera
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/environment/ament_prefix_path.sh
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/environment/ament_prefix_path.dsv
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/environment/path.sh
+[3.251s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/environment/path.dsv
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/local_setup.bash
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/local_setup.sh
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/local_setup.zsh
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/local_setup.dsv
+[3.252s] -- Installing: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/package.dsv
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/ament_index/resource_index/packages/mindvision_camera
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/ament_index/resource_index/rclcpp_components/mindvision_camera
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/cmake/ament_cmake_export_libraries-extras.cmake
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/cmake/mindvision_cameraConfig.cmake
+[3.252s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/cmake/mindvision_cameraConfig-version.cmake
+[3.253s] -- Up-to-date: /home/fhs/ros_ws/install/mindvision_camera/share/mindvision_camera/package.xml
+[3.254s] Invoked command in '/home/fhs/ros_ws/build/mindvision_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/fhs/ros_ws/build/mindvision_camera

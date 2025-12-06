@@ -66,6 +66,19 @@ public:
     // Declare camera parameters
     declareParameters();
 
+    // 确保触发模式为连续采集（非软触发/外部触发），避免取帧超时
+    // 0: 连续采集, 1: 软触发, 2: 外部触发
+    {
+      int trig_mode = -1;
+      CameraGetTriggerMode(h_camera_, &trig_mode);
+      if (trig_mode != 0) {
+        CameraSetTriggerMode(h_camera_, 0);
+        RCLCPP_INFO(this->get_logger(), "Set trigger mode to continuous (0), previous = %d", trig_mode);
+      } else {
+        RCLCPP_INFO(this->get_logger(), "Trigger mode already continuous (0)");
+      }
+    }
+
     // 让SDK进入工作模式，开始接收来自相机发送的图像
     // 数据。如果当前相机是触发模式，则需要接收到
     // 触发帧以后才会更新图像。
@@ -124,7 +137,11 @@ public:
           CameraReleaseImageBuffer(h_camera_, pby_buffer_);
           fail_conut_ = 0;
         } else {
-          RCLCPP_WARN(this->get_logger(), "Failed to get image buffer, status = %d", status);
+          if (status == CAMERA_STATUS_TIME_OUT) {
+            RCLCPP_WARN(this->get_logger(), "Failed to get image buffer: TIMEOUT (%d)", status);
+          } else {
+            RCLCPP_WARN(this->get_logger(), "Failed to get image buffer, status = %d", status);
+          }
           fail_conut_++;
         }
 

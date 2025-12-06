@@ -3,4 +3,7 @@
     camera_name: mv_camera
 
     exposure_time: 6000
-    analog_gain: 64
+    # analog_gain: 设置为合法整数范围内的值。
+    # 如果不确定硬件支持的范围，建议先注释掉，
+    # 让节点使用相机当前默认值（通过 CameraGetAnalogGain 获取）。
+    # analog_gain: 64
